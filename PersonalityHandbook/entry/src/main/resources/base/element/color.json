@@ -1,0 +1,100 @@
+{
+  "color": [
+    {
+      "name": "handbook_paper",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "handbook_ink",
+      "value": "#202124"
+    },
+    {
+      "name": "handbook_muted",
+      "value": "#60656B"
+    },
+    {
+      "name": "handbook_rule",
+      "value": "#ECEEF0"
+    },
+    {
+      "name": "handbook_surface",
+      "value": "#F6F7F8"
+    },
+    {
+      "name": "handbook_cover",
+      "value": "#F7F5F1"
+    },
+    {
+      "name": "handbook_primary",
+      "value": "#202124"
+    },
+    {
+      "name": "handbook_on_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "handbook_error",
+      "value": "#8C4035"
+    },
+    {
+      "name": "handbook_favorite",
+      "value": "#B57606"
+    },
+    {
+      "name": "handbook_like",
+      "value": "#C8334C"
+    },
+    {
+      "name": "handbook_ripples_green",
+      "value": "#6D8A7F"
+    },
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "handbook_tag_purple_background",
+      "value": "#F1EAF8"
+    },
+    {
+      "name": "handbook_tag_purple_text",
+      "value": "#62388A"
+    },
+    {
+      "name": "handbook_tag_green_background",
+      "value": "#E7F2E9"
+    },
+    {
+      "name": "handbook_tag_green_text",
+      "value": "#2C6245"
+    },
+    {
+      "name": "handbook_tag_blue_background",
+      "value": "#E7EFF8"
+    },
+    {
+      "name": "handbook_tag_blue_text",
+      "value": "#285986"
+    },
+    {
+      "name": "handbook_tag_yellow_background",
+      "value": "#FAF0D5"
+    },
+    {
+      "name": "handbook_tag_yellow_text",
+      "value": "#765318"
+    },
+    {
+      "name": "handbook_ripples_purple",
+      "value": "#897397"
+    },
+    {
+      "name": "handbook_ripples_blue",
+      "value": "#64849E"
+    },
+    {
+      "name": "handbook_ripples_yellow",
+      "value": "#937741"
+    }
+  ]
+}
